@@ -1,0 +1,16 @@
+
+{
+  "name": "pointify/api",
+  "description": "API de gestion de présence Pointify",
+  "type": "project",
+  "require": {
+    "php": "^8.4",
+    "ext-pdo": "*",
+    "ext-pdo_mysql": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "pointify\\": ""
+    }
+  }
+}
